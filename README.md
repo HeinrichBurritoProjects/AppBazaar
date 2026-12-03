@@ -13,6 +13,7 @@ Copy the code here:
 </a>
 ```
 Enter it into the README
+
 And add Bazaar.png (download from this repo's assets)
 
 Here's how it will look
