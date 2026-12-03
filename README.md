@@ -1,7 +1,7 @@
 ### AppBazaar
-## AppBazaar to get apps
+AppBazaar to get apps
 
-# If you want your app to be on the AppBazaar, please do this:
+If you want your app to be on the AppBazaar, please do this:
 
 # 1.) Submit the application here
 You need to have a GitHub repo of your app, with the apk in latest release.
