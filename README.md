@@ -1,4 +1,4 @@
-### AppBazaar
+## AppBazaar
 AppBazaar to get apps
 
 If you want your app to be on the AppBazaar, please do this:
